@@ -6,7 +6,6 @@ const BASE = "https://raw.githubusercontent.com/lusxk4/bigboom-assets/main/img";
 interface ComboProduct {
   name: string;
   image: string;
-  originalPrice: string;
   price: string;
   link: string;
   badge?: string;
@@ -16,68 +15,54 @@ const combos: ComboProduct[] = [
   {
     name: "Combo: 1 Proteína de Cada Sabor",
     image: `${BASE}/3%20potes%20proteina.png`,
-    originalPrice: "R$ 499,90",
-    price: "R$ 149,96",
+    price: "R$ 499,90",
     link: "https://pv.b4you.com.br/api/product/c/gVcXEAQgJ4/zdgjceRJP2",
     badge: "MAIS VENDIDO",
   },
   {
     name: "Proteína Mousse de Chocolate - 3 Potes",
     image: `${BASE}/3%20potes%20proteina.png`,
-    originalPrice: "R$ 499,90",
-    price: "R$ 149,96",
+    price: "R$ 499,90",
     link: "https://pv.b4you.com.br/api/product/c/u8476_MDUA/zdgjceRJP2",
   },
   {
     name: "Proteína Frutas Vermelhas - 3 Potes",
     image: `${BASE}/3%20potes%20proteina.png`,
-    originalPrice: "R$ 499,00",
-    price: "R$ 149,69",
+    price: "R$ 499,00",
     link: "https://pv.b4you.com.br/api/product/c/u02H5vFAUU/zdgjceRJP2",
   },
   {
     name: "Proteína Frutas Vermelhas + Mousse de Chocolate",
     image: `${BASE}/2%20potes%20choco-frutas.png`,
-    originalPrice: "R$ 349,90",
-    price: "R$ 104,96",
+    price: "R$ 349,90",
     link: "https://pv.b4you.com.br/api/product/c/OxW_cSCxKe/zdgjceRJP2",
     badge: "COMBO",
   },
   {
     name: "Proteína Mousse de Chocolate - 2 Potes",
     image: `${BASE}/2-potes.png`,
-    originalPrice: "R$ 349,90",
-    price: "R$ 104,96",
+    price: "R$ 349,90",
     link: "https://pv.b4you.com.br/api/product/c/N3kkydgrZR/zdgjceRJP2",
   },
   {
     name: "Proteína Frutas Vermelhas - 2 Potes",
     image: `${BASE}/2%20potes%20choco-frutas.png`,
-    originalPrice: "R$ 349,90",
-    price: "R$ 104,96",
+    price: "R$ 349,90",
     link: "https://pv.b4you.com.br/api/product/c/Q6CbovT5J7/zdgjceRJP2",
   },
   {
     name: "Proteína Mousse de Chocolate",
     image: `${BASE}/Pote-chocolate.png`,
-    originalPrice: "R$ 189,90",
-    price: "R$ 56,96",
+    price: "R$ 189,90",
     link: "https://pv.b4you.com.br/api/product/c/kEgtmTp9uR/zdgjceRJP2",
   },
   {
     name: "Proteína Frutas Vermelhas",
     image: `${BASE}/pote%20Frutas-Vermelhas.png`,
-    originalPrice: "R$ 189,90",
-    price: "R$ 56,96",
+    price: "R$ 189,90",
     link: "https://pv.b4you.com.br/api/product/c/sKKQZDWahF/zdgjceRJP2",
   },
 ];
-
-const calcDiscount = (original: string, price: string) => {
-  const o = parseFloat(original.replace("R$ ", "").replace(",", "."));
-  const p = parseFloat(price.replace("R$ ", "").replace(",", "."));
-  return Math.round(((o - p) / o) * 100);
-};
 
 const cardVariants = {
   hidden: { opacity: 0, y: 40, scale: 0.95 },
@@ -94,7 +79,9 @@ const cardVariants = {
 };
 
 const ComboCard = ({ product, index }: { product: ComboProduct; index: number }) => {
-  const discount = calcDiscount(product.originalPrice, product.price);
+  const installments = (parseFloat(product.price.replace("R$ ", "").replace(",", ".")) / 3)
+    .toFixed(2)
+    .replace(".", ",");
 
   return (
     <motion.a
@@ -111,24 +98,13 @@ const ComboCard = ({ product, index }: { product: ComboProduct; index: number })
       className="group block bg-card rounded-xl overflow-hidden border border-border relative"
       style={{ boxShadow: "var(--shadow-card)" }}
     >
-      {/* Discount badge */}
-      <motion.span
-        initial={{ scale: 0 }}
-        whileInView={{ scale: 1 }}
-        transition={{ type: "spring", stiffness: 500, delay: 0.3 + index * 0.05 }}
-        viewport={{ once: true }}
-        className="absolute top-2 left-2 sm:top-3 sm:left-3 z-10 bg-destructive text-destructive-foreground text-[10px] sm:text-xs font-display font-bold px-1.5 sm:px-2 py-0.5 sm:py-1 rounded-md"
-      >
-        -{discount}% OFF
-      </motion.span>
-
       {product.badge && (
         <motion.span
           initial={{ scale: 0 }}
           whileInView={{ scale: 1 }}
-          transition={{ type: "spring", stiffness: 500, delay: 0.4 + index * 0.05 }}
+          transition={{ type: "spring", stiffness: 500, delay: 0.3 + index * 0.05 }}
           viewport={{ once: true }}
-          className="absolute top-2 right-2 sm:top-3 sm:right-3 z-10 bg-primary text-primary-foreground text-[10px] sm:text-xs font-display font-bold px-1.5 sm:px-2 py-0.5 sm:py-1 rounded-md flex items-center gap-1"
+          className="absolute top-2 left-2 sm:top-3 sm:left-3 z-10 bg-primary text-primary-foreground text-[10px] sm:text-xs font-display font-bold px-1.5 sm:px-2 py-0.5 sm:py-1 rounded-md flex items-center gap-1"
         >
           <Flame size={10} />
           {product.badge}
@@ -160,14 +136,11 @@ const ComboCard = ({ product, index }: { product: ComboProduct; index: number })
         </div>
 
         <div className="flex flex-col gap-0.5">
-          <span className="text-[10px] sm:text-xs text-muted-foreground line-through">
-            {product.originalPrice}
-          </span>
           <span className="font-display font-bold text-bigboom-green text-base sm:text-lg">
             {product.price}
           </span>
           <span className="text-[9px] sm:text-[10px] text-muted-foreground">
-            ou 3x de R$ {(parseFloat(product.price.replace("R$ ", "").replace(",", ".")) / 3).toFixed(2).replace(".", ",")}
+            ou 3x de R$ {installments}
           </span>
         </div>
       </div>
@@ -199,7 +172,7 @@ const CombosSection = () => {
             Combos <span className="bigboom-text-gradient">Proteína Beauty</span>
           </h2>
           <p className="text-sm sm:text-base text-muted-foreground max-w-md mx-auto">
-            Até <span className="font-bold text-primary">70% OFF</span> nos combos mais amados do Brasil 💖
+            Os combos mais amados do Brasil 💖
           </p>
         </motion.div>
 

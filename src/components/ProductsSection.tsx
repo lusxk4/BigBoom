@@ -5,8 +5,6 @@ interface Product {
   name: string;
   image: string;
   price: string;
-  originalPrice?: string;
-  discount?: string;
   rating?: number;
   reviews?: number;
   link: string;
@@ -16,9 +14,7 @@ const products: Product[] = [
   {
     name: "Creatina 3 em 1 BigBoom",
     image: "/images/creatina.webp",
-    price: "R$ 167,90",
-    originalPrice: "R$ 169,00",
-    discount: "1%",
+    price: "R$ 169,00",
     rating: 5,
     reviews: 732,
     link: "https://usebigboom.com.br/products/creatina-3-em-1-bigboom",
@@ -26,9 +22,7 @@ const products: Product[] = [
   {
     name: "Proteína Beauty Mousse de Chocolate",
     image: "https://raw.githubusercontent.com/lusxk4/bigboom-assets/main/img/Pote-chocolate.png",
-    price: "R$ 56,96",
-    originalPrice: "R$ 189,90",
-    discount: "70%",
+    price: "R$ 189,90",
     rating: 5,
     reviews: 245,
     link: "https://pv.b4you.com.br/api/product/c/kEgtmTp9uR/zdgjceRJP2",
@@ -36,9 +30,7 @@ const products: Product[] = [
   {
     name: "Pré-Treino BigBoom",
     image: "https://usebigboom.com.br/cdn/shop/files/estudio-pre-treino-uva.webp",
-    price: "R$ 129,90",
-    originalPrice: "R$ 131,00",
-    discount: "1%",
+    price: "R$ 131,00",
     rating: 5,
     reviews: 84,
     link: "https://usebigboom.com.br/products/pre-treino-bigboom",
@@ -46,9 +38,7 @@ const products: Product[] = [
   {
     name: "Proteína Beauty Frutas Vermelhas",
     image: "https://raw.githubusercontent.com/lusxk4/bigboom-assets/main/img/pote%20Frutas-Vermelhas.png",
-    price: "R$ 56,96",
-    originalPrice: "R$ 189,90",
-    discount: "70%",
+    price: "R$ 189,90",
     rating: 5,
     reviews: 198,
     link: "https://pv.b4you.com.br/api/product/c/sKKQZDWahF/zdgjceRJP2",
@@ -64,9 +54,7 @@ const products: Product[] = [
   {
     name: "Combo 3 Potes Proteína Beauty",
     image: "https://raw.githubusercontent.com/lusxk4/bigboom-assets/main/img/3%20potes%20proteina.png",
-    price: "R$ 149,96",
-    originalPrice: "R$ 499,90",
-    discount: "70%",
+    price: "R$ 499,90",
     rating: 5,
     reviews: 312,
     link: "https://pv.b4you.com.br/api/product/c/u8476_MDUA/zdgjceRJP2",
@@ -103,19 +91,6 @@ const ProductCard = ({ product, index }: { product: Product; index: number }) =>
     style={{ boxShadow: "var(--shadow-card)" }}
   >
     <div className="relative overflow-hidden bg-secondary aspect-square flex items-center justify-center">
-      {product.discount && (
-        <motion.span
-          initial={{ scale: 0 }}
-          whileInView={{ scale: 1 }}
-          transition={{ type: "spring", stiffness: 500, delay: 0.3 + index * 0.1 }}
-          viewport={{ once: true }}
-          className={`absolute top-2 left-2 sm:top-3 sm:left-3 z-10 text-primary-foreground text-[10px] sm:text-xs font-display font-bold px-1.5 sm:px-2 py-0.5 sm:py-1 rounded-md ${
-            parseInt(product.discount) >= 50 ? "bg-destructive" : "bg-primary"
-          }`}
-        >
-          -{product.discount} OFF
-        </motion.span>
-      )}
       <img
         src={product.image}
         alt={product.name}
@@ -141,18 +116,9 @@ const ProductCard = ({ product, index }: { product: Product; index: number }) =>
           )}
         </div>
       )}
-      <div className="flex items-baseline gap-1.5 sm:gap-2 flex-wrap">
-        <span className={`font-display font-bold text-sm sm:text-base ${
-          product.originalPrice && parseInt(product.discount || "0") >= 50
-            ? "text-bigboom-green"
-            : "text-foreground"
-        }`}>
-          {product.price}
-        </span>
-        {product.originalPrice && (
-          <span className="text-[10px] sm:text-sm text-muted-foreground line-through">{product.originalPrice}</span>
-        )}
-      </div>
+      <span className="font-display font-bold text-sm sm:text-base text-bigboom-green">
+        {product.price}
+      </span>
     </div>
   </motion.a>
 );
