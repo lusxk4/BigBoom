@@ -136,61 +136,171 @@ const allProducts: Product[] = [
     description: "Proteína Beauty sabor Frutas Vermelhas. Refrescante e poderosa!",
     installments: "3x de R$ 18,98",
   },
-  // === OUTROS PRODUTOS ===
+
+  // === CREATINA ===
   {
-    id: "creatina",
-    name: "Creatina 3 em 1 BigBoom",
-    image: "/images/creatina.webp",
-    originalPrice: "R$ 169,00",
-    price: "R$ 167,90",
-    discount: 1,
-    rating: 5,
-    reviews: 732,
-    link: "https://usebigboom.com.br/products/creatina-3-em-1-bigboom",
-    category: "Creatina",
-    description: "A creatina mais completa do mercado: Creatina + Colágeno + Vitaminas. Shape explosivo!",
-    badge: "BEST SELLER",
-  },
-  {
-    id: "pre-treino",
-    name: "Pré-Treino BigBoom",
+    id: "creatina-pink-3",
+    name: "Creatina Big Boom Pink Lemonade - 3 Potes",
     image: "https://usebigboom.com.br/cdn/shop/files/estudio-pre-treino-uva.webp",
-    originalPrice: "R$ 131,00",
-    price: "R$ 129,90",
-    discount: 1,
+    originalPrice: "R$ 399,00",
+    price: "R$ 139,64",
+    discount: 65,
     rating: 5,
-    reviews: 84,
-    link: "https://usebigboom.com.br/products/pre-treino-bigboom",
-    category: "Pré-Treino",
-    description: "Energia explosiva para seu treino! Foco, disposição e pump do início ao fim.",
+    reviews: 184,
+    link: "https://b4.app/DP7bGcDH",
+    category: "Creatina",
+    description: "Kit com 3 potes de Creatina Pink Lemonade BigBoom. Máxima performance e sabor incrível!",
+    installments: "3x de R$ 46,54",
+    badge: "MAIS VENDIDO",
   },
   {
-    id: "proteina-beauty-original",
-    name: "Proteína Beauty BigBoom",
-    image: "https://usebigboom.com.br/cdn/shop/files/estudio-proteina-baunilha.webp",
-    originalPrice: "R$ 191,00",
-    price: "R$ 189,90",
-    discount: 1,
+    id: "creatina-melancia-3",
+    name: "Creatina Melancia Big Boom - 3 Potes",
+    image: "https://usebigboom.com.br/cdn/shop/files/estudio-pre-treino-uva.webp",
+    originalPrice: "R$ 397,90",
+    price: "R$ 139,26",
+    discount: 65,
     rating: 5,
-    reviews: 8,
-    link: "https://usebigboom.com.br/products/proteina-beauty-bigboom",
-    category: "Proteína",
-    description: "Proteína com colágeno, biotina e vitaminas. Beleza de dentro para fora!",
+    reviews: 156,
+    link: "https://b4.app/CPCnCm7W",
+    category: "Creatina",
+    description: "Kit com 3 potes de Creatina Melancia BigBoom. Hidratação e força no treino!",
+    installments: "3x de R$ 46,42",
   },
   {
-    id: "bigcalm",
-    name: "BigCalm BigBoom",
+    id: "creatina-pink-2",
+    name: "Creatina Big Boom Pink Lemonade - 2 Potes",
+    image: "https://usebigboom.com.br/cdn/shop/files/estudio-pre-treino-uva.webp",
+    originalPrice: "R$ 299,00",
+    price: "R$ 104,64",
+    discount: 65,
+    rating: 5,
+    reviews: 97,
+    link: "https://b4.app/hX5e2UmJ",
+    category: "Creatina",
+    description: "2 potes de Creatina Pink Lemonade BigBoom. Estoque garantido para seu treino!",
+    installments: "3x de R$ 34,88",
+  },
+  {
+    id: "creatina-melancia-2",
+    name: "Creatina Melancia Big Boom - 2 Potes",
+    image: "https://usebigboom.com.br/cdn/shop/files/estudio-pre-treino-uva.webp",
+    originalPrice: "R$ 297,90",
+    price: "R$ 104,25",
+    discount: 65,
+    rating: 5,
+    reviews: 88,
+    link: "https://b4.app/_UQJtzPx",
+    category: "Creatina",
+    description: "2 potes de Creatina Melancia BigBoom. Sabor refrescante para treinar mais!",
+    installments: "3x de R$ 34,75",
+  },
+  {
+    id: "creatina-mix",
+    name: "Creatina Melancia + Creatina Pink Lemonade",
+    image: "https://usebigboom.com.br/cdn/shop/files/estudio-pre-treino-uva.webp",
+    originalPrice: "R$ 297,90",
+    price: "R$ 104,25",
+    discount: 65,
+    rating: 5,
+    reviews: 73,
+    link: "https://b4.app/aOahelda",
+    category: "Creatina",
+    description: "Combo perfeito: um de cada sabor de Creatina BigBoom. Variedade e economia!",
+    installments: "3x de R$ 34,75",
+    badge: "COMBO",
+  },
+  {
+    id: "creatina-melancia-bigcalm",
+    name: "Creatina Melancia + Bigcalm Maracujá",
+    image: "https://usebigboom.com.br/cdn/shop/files/estudio-pre-treino-uva.webp",
+    originalPrice: "R$ 268,02",
+    price: "R$ 93,80",
+    discount: 65,
+    rating: 5,
+    reviews: 61,
+    link: "https://b4.app/HZ-DDzeB",
+    category: "Creatina",
+    description: "Performance + descanso: Creatina Melancia com BigCalm Maracujá no mesmo kit!",
+    installments: "3x de R$ 31,26",
+    badge: "COMBO",
+  },
+  {
+    id: "creatina-pink-1",
+    name: "Creatina Big Boom Pink Lemonade - 1 Pote",
+    image: "https://usebigboom.com.br/cdn/shop/files/estudio-pre-treino-uva.webp",
+    originalPrice: "R$ 169,00",
+    price: "R$ 59,14",
+    discount: 65,
+    rating: 5,
+    reviews: 203,
+    link: "https://b4.app/47vBMulu",
+    category: "Creatina",
+    description: "Creatina BigBoom sabor Pink Lemonade. Energia e força para seus treinos!",
+    installments: "3x de R$ 19,71",
+  },
+  {
+    id: "creatina-melancia-1",
+    name: "Creatina Melancia Big Boom - 1 Pote",
+    image: "https://usebigboom.com.br/cdn/shop/files/estudio-pre-treino-uva.webp",
+    originalPrice: "R$ 167,90",
+    price: "R$ 58,76",
+    discount: 65,
+    rating: 5,
+    reviews: 178,
+    link: "https://b4.app/s4yabULY",
+    category: "Creatina",
+    description: "Creatina BigBoom sabor Melancia. Refrescante e potente para cada treino!",
+    installments: "3x de R$ 19,58",
+  },
+
+  // === BEM-ESTAR ===
+  {
+    id: "bigcalm-3",
+    name: "Bigcalm Bigboom - 3 Potes",
     image: "https://usebigboom.com.br/cdn/shop/files/estudio-bigcalm.webp",
-    price: "R$ 129,90",
+    originalPrice: "R$ 309,60",
+    price: "R$ 108,35",
+    discount: 65,
     rating: 5,
-    reviews: 10,
-    link: "https://usebigboom.com.br/products/bigcalm-bigboom",
+    reviews: 94,
+    link: "https://b4.app/TRCZH9HJ",
     category: "Bem-Estar",
-    description: "Fórmula natural para relaxamento e sono de qualidade. Acorde renovada!",
+    description: "Kit 3 potes de BigCalm BigBoom. Sono profundo e recuperação máxima!",
+    installments: "3x de R$ 36,11",
+    badge: "MAIS VENDIDO",
+  },
+  {
+    id: "bigcalm-2",
+    name: "Bigcalm Bigboom - 2 Potes",
+    image: "https://usebigboom.com.br/cdn/shop/files/estudio-bigcalm.webp",
+    originalPrice: "R$ 219,30",
+    price: "R$ 76,74",
+    discount: 65,
+    rating: 5,
+    reviews: 67,
+    link: "https://b4.app/VPC8kaRU",
+    category: "Bem-Estar",
+    description: "2 potes de BigCalm BigBoom. Relaxe, durma melhor e acorde renovada!",
+    installments: "3x de R$ 25,58",
+  },
+  {
+    id: "bigcalm-1",
+    name: "Bigcalm Bigboom - 1 Pote",
+    image: "https://usebigboom.com.br/cdn/shop/files/estudio-bigcalm.webp",
+    originalPrice: "R$ 129,90",
+    price: "R$ 45,46",
+    discount: 65,
+    rating: 5,
+    reviews: 132,
+    link: "https://b4.app/fe948AEm",
+    category: "Bem-Estar",
+    description: "BigCalm BigBoom. Fórmula natural para relaxamento e sono de qualidade!",
+    installments: "3x de R$ 15,15",
   },
 ];
 
-const categories = ["Todos", "Proteína", "Creatina", "Pré-Treino", "Bem-Estar"];
+const categories = ["Todos", "Proteína", "Creatina", "Bem-Estar"];
 
 const cardVariants = {
   hidden: { opacity: 0, y: 30, scale: 0.95 },
@@ -210,25 +320,31 @@ const ProductsPage = () => {
   const [activeCategory, setActiveCategory] = useState("Todos");
   const [showFilters, setShowFilters] = useState(false);
 
-  const filtered = activeCategory === "Todos"
-    ? allProducts
-    : allProducts.filter((p) => p.category === activeCategory);
+  const filtered =
+    activeCategory === "Todos"
+      ? allProducts
+      : allProducts.filter((p) => p.category === activeCategory);
 
   return (
     <div className="min-h-screen bg-background">
       {/* Header */}
       <header className="sticky top-0 z-50 bg-card/98 backdrop-blur-lg shadow-sm border-b border-border">
         <div className="container flex items-center justify-between h-14 sm:h-16 px-4">
-          <a href="/" className="flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors">
+          <a
+            href="/"
+            className="flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors"
+          >
             <ArrowLeft size={18} />
             <span className="text-sm font-display font-semibold hidden sm:inline">Voltar</span>
           </a>
           <a href="/">
-            <span className="font-display font-black text-xl sm:text-2xl bigboom-text-gradient tracking-tight">
-              BIGBOOM
-            </span>
+            <img
+              src="https://usebigboom.com.br/cdn/shop/files/Logo_f488d001-8841-4383-be90-956770c8dcac.png?v=1723653254&width=150"
+              alt="BigBoom Logo"
+              className="h-8 sm:h-10 w-auto object-contain"
+            />
           </a>
-          <div className="w-16" /> {/* spacer */}
+          <div className="w-16" />
         </div>
       </header>
 
@@ -240,7 +356,6 @@ const ProductsPage = () => {
       </div>
 
       <div className="container px-4 py-8 sm:py-12">
-        {/* Title */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -255,14 +370,12 @@ const ProductsPage = () => {
           </p>
         </motion.div>
 
-        {/* Category filters */}
         <motion.div
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.4, delay: 0.2 }}
           className="mb-8"
         >
-          {/* Desktop filters */}
           <div className="hidden sm:flex items-center justify-center gap-2 flex-wrap">
             {categories.map((cat) => (
               <button
@@ -279,7 +392,6 @@ const ProductsPage = () => {
             ))}
           </div>
 
-          {/* Mobile filter dropdown */}
           <div className="sm:hidden">
             <button
               onClick={() => setShowFilters(!showFilters)}
@@ -289,7 +401,10 @@ const ProductsPage = () => {
                 <Filter size={16} />
                 {activeCategory}
               </span>
-              <ChevronDown size={16} className={`transition-transform ${showFilters ? "rotate-180" : ""}`} />
+              <ChevronDown
+                size={16}
+                className={`transition-transform ${showFilters ? "rotate-180" : ""}`}
+              />
             </button>
             <AnimatePresence>
               {showFilters && (
@@ -304,7 +419,10 @@ const ProductsPage = () => {
                     {categories.map((cat) => (
                       <button
                         key={cat}
-                        onClick={() => { setActiveCategory(cat); setShowFilters(false); }}
+                        onClick={() => {
+                          setActiveCategory(cat);
+                          setShowFilters(false);
+                        }}
                         className={`text-left px-4 py-2.5 rounded-lg text-sm font-display font-medium transition-colors ${
                           activeCategory === cat
                             ? "bg-primary/10 text-primary"
@@ -321,12 +439,11 @@ const ProductsPage = () => {
           </div>
         </motion.div>
 
-        {/* Results count */}
         <p className="text-xs text-muted-foreground mb-4 sm:mb-6">
-          {filtered.length} produto{filtered.length !== 1 ? "s" : ""} encontrado{filtered.length !== 1 ? "s" : ""}
+          {filtered.length} produto{filtered.length !== 1 ? "s" : ""} encontrado
+          {filtered.length !== 1 ? "s" : ""}
         </p>
 
-        {/* Products grid */}
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4 md:gap-6">
           <AnimatePresence mode="wait">
             {filtered.map((product, index) => (
@@ -341,7 +458,6 @@ const ProductsPage = () => {
                 className="group bg-card rounded-xl overflow-hidden border border-border relative flex flex-col"
                 style={{ boxShadow: "var(--shadow-card)" }}
               >
-                {/* Badges */}
                 <div className="absolute top-2 left-2 sm:top-3 sm:left-3 z-10 flex flex-col gap-1">
                   {product.discount && product.discount >= 10 && (
                     <span className="bg-destructive text-destructive-foreground text-[10px] sm:text-xs font-display font-bold px-1.5 sm:px-2 py-0.5 sm:py-1 rounded-md">
@@ -355,7 +471,6 @@ const ProductsPage = () => {
                   )}
                 </div>
 
-                {/* Image */}
                 <div className="relative overflow-hidden bg-secondary aspect-square flex items-center justify-center p-3 sm:p-4">
                   <img
                     src={product.image}
@@ -366,7 +481,6 @@ const ProductsPage = () => {
                   <div className="absolute inset-0 bg-foreground/0 group-hover:bg-foreground/5 transition-colors duration-300" />
                 </div>
 
-                {/* Info */}
                 <div className="p-3 sm:p-4 flex flex-col flex-1">
                   <h3 className="font-display font-bold text-foreground text-xs sm:text-sm mb-1.5 line-clamp-2 min-h-[2rem] sm:min-h-[2.5rem]">
                     {product.name}
@@ -376,26 +490,32 @@ const ProductsPage = () => {
                     {product.description}
                   </p>
 
-                  {/* Rating */}
                   <div className="flex items-center gap-0.5 mb-2">
                     {Array.from({ length: 5 }).map((_, i) => (
-                      <Star key={i} size={10} className="fill-bigboom-gold text-bigboom-gold sm:w-3 sm:h-3" />
+                      <Star
+                        key={i}
+                        size={10}
+                        className="fill-bigboom-gold text-bigboom-gold sm:w-3 sm:h-3"
+                      />
                     ))}
-                    <span className="text-[10px] sm:text-xs text-muted-foreground ml-1">({product.reviews})</span>
+                    <span className="text-[10px] sm:text-xs text-muted-foreground ml-1">
+                      ({product.reviews})
+                    </span>
                   </div>
 
-                  {/* Price */}
                   <div className="mt-auto">
                     {product.originalPrice && product.discount && product.discount >= 10 && (
                       <span className="text-[10px] sm:text-xs text-muted-foreground line-through block">
                         {product.originalPrice}
                       </span>
                     )}
-                    <span className={`font-display font-bold text-base sm:text-lg block ${
-                      product.discount && product.discount >= 10
-                        ? "text-bigboom-green"
-                        : "text-foreground"
-                    }`}>
+                    <span
+                      className={`font-display font-bold text-base sm:text-lg block ${
+                        product.discount && product.discount >= 10
+                          ? "text-bigboom-green"
+                          : "text-foreground"
+                      }`}
+                    >
                       {product.price}
                     </span>
                     {product.installments && (
@@ -405,7 +525,6 @@ const ProductsPage = () => {
                     )}
                   </div>
 
-                  {/* CTA Button */}
                   <a
                     href={product.link}
                     target="_blank"
@@ -439,7 +558,7 @@ const ProductsPage = () => {
               Estamos prontos para te ajudar a escolher o melhor produto.
             </p>
             <a
-              href="https://wa.me/5511999999999"
+              href="https://wa.me/5511980296318"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-bigboom-green text-primary-foreground font-display font-bold text-sm px-6 py-3 rounded-full hover:brightness-110 transition-all"

@@ -190,9 +190,7 @@ const ProductsSection = () => {
           className="text-center mt-8 sm:mt-10"
         >
           <motion.a
-            href="https://usebigboom.com.br/collections/all"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="/produtos"
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
             className="inline-block bg-primary text-primary-foreground font-display font-bold text-xs sm:text-sm px-6 sm:px-8 py-3 rounded-full hover:brightness-110 transition-all duration-300"
